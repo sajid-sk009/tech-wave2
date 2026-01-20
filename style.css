@@ -1,0 +1,712 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    "Inter",
+    -apple-system,
+    sans-serif;
+}
+
+body {
+  background-color: #1a0b3c;
+  color: white;
+}
+/* ........................nav,,,,,,,,,,,,,,,,,, */
+
+/* Navbar Container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background-color: #0d0221;
+  color: white;
+}
+
+/* Logo Styling */
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.gradient-text {
+  background: linear-gradient(to right, #ff7eb3, #e100ff);
+  background-clip: text;
+  color: transparent;
+}
+
+/* Navigation Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #e0e0e0;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+/* Subscribe Button */
+.subscribe-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  background: linear-gradient(to right, #ffcc33, #ff3366, #9933ff);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.subscribe-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 51, 102, 0.4);
+}
+
+.subscribe-btn span {
+  font-size: 18px;
+}
+
+.hamburger-menu-section{
+    display: none;
+}
+
+.hamburger-menu-image{
+    width: 30px;
+    height: 30px;
+}
+
+/* ............banner........... */
+
+.banner {
+  position: relative;
+  width: 100%;
+  min-height: 500px;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: white;
+  font-family: "Inter", sans-serif;
+  text-align: center;
+  padding: 100px 0px;
+}
+
+/* Background Image Layer */
+.banner-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("/assets/hero-bg.png");
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.content-wrapper {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+}
+
+/* Central Hero Circle */
+.hero-circle {
+  width: clamp(220px, 55vw, 350px);
+  height: clamp(220px, 55vw, 350px);
+  background-image: url("/assets/hero-circle.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  border-radius: 50%;
+  margin: 0 auto 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  border: 3px solid #241056;
+  box-shadow: 0 20px 60px rgba(145, 0, 248, 0.35), 0 10px 24px rgba(251, 9, 180, 0.22);
+}
+
+.mic-icon {
+  width: 34%;
+  height: auto;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.25));
+}
+
+/* "NEW" Badge */
+.hero-circle .badge-new {
+  position: absolute;
+  top: 8%;
+  right: 6%;
+  background: #03fa55;
+  color: #0a0909;
+  font-size: 16px;
+  font-weight: 800;
+  padding: 8px 12px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0, 255, 163, 0.4);
+}
+
+/* text */
+.brand-title {
+  font-size: 70px;
+  font-weight: 800;
+  margin: 0 0 10px 0;
+}
+
+.tagline {
+  font-size: 20px;
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+/* Buttons */
+.banner-button-section {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 10px 35px;
+  border-radius: 100px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  background-color: #1a0b2e;
+}
+.spotify-btn {
+  background: linear-gradient(10deg, #f7e93f, #fb09b4, #9100f8);
+  color: rgb(242, 245, 243);
+}
+.box-btn {
+  border: 1.5px solid rgb(5, 248, 5);
+  color: rgb(15, 177, 88);
+}
+
+.img {
+  margin: 8px;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* -- ......about-section..... -- */
+
+.about-section {
+  background-color: #1a0b2e;
+  color: #ffffff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.description,
+.cta-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #d1d1d1;
+  max-width: 800px;
+  margin: 0 auto 20px auto;
+}
+
+.cta-text {
+  margin-top: 40px;
+  margin-bottom: 60px;
+}
+
+/* Divider Line */
+.stats-grid {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.stat-item {
+  /* grid items */
+}
+
+.stat-number {
+  display: block;
+  font-size: 3rem;
+  font-weight: 800;
+  color: #00ff88;
+  margin-bottom: 10px;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ............Why Choose TechWave............. */
+
+.why-choose {
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 60px 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  font-weight: 700;
+}
+
+/* Grid Layout */
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; /* 3 Equal columns */
+  grid-gap: 24px;
+}
+
+/* Card Styling */
+.card {
+  background-color: #25164d;
+  padding: 40px;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  margin-top: 20px;
+}
+
+.card p {
+  color: #b3a9c9;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* Icon Gradients */
+.icon {
+  font-size: 2rem;
+  display: inline-block;
+  background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);
+  background-clip: text;
+  color: transparent;
+}
+
+/* Specific Grid Positioning */
+.card-tall {
+  grid-row: span 2;
+}
+
+.card-wide-top,
+.card-wide-middle {
+  grid-column: span 2;
+  flex-direction: column;
+  padding: 30px 40px;
+}
+
+.card-wide-bottom {
+  grid-column: span 2;
+}
+
+.card-small {
+  grid-column: span 1;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 900px) {
+  .grid-container {
+    grid-template-columns: 1fr; /* Stack everything on small screens */
+  }
+
+  .card-tall,
+  .card-wide-top,
+  .card-wide-middle,
+  .card-wide-bottom,
+  .card-small {
+    grid-column: span 1;
+    grid-row: auto;
+  }
+}
+
+/* ...........Featured Episodes....... */
+
+.episodes-section {
+  width: 100%;
+  background-color: #1a0b2e;
+  padding: 60px 20px;
+}
+
+.episodes-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Card Styling */
+.episode-card {
+  background-color: #21123d;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 350px;
+  transition: transform 0.3s ease;
+}
+
+.episode-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image Section */
+.image-wrapper {
+  position: relative;
+  height: 200px;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Play Button Overlay */
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(45deg, #ff00ff, #ffcc00);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Text Content Section */
+.card-content {
+  padding: 25px;
+}
+
+.card-content h3 {
+  font-size: 1.3rem;
+  margin: 0 0 15px 0;
+  line-height: 1.4;
+}
+
+.card-content p {
+  font-size: 0.95rem;
+  color: #b0a4c5;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Duration Styling */
+.duration {
+  color: #00ff88; /* Neon green text */
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.clock-icon {
+  font-size: 1rem;
+}
+
+iframe {
+  width: 100%;
+  height: 100%;
+}
+/* ..........host-section....... */
+
+.host-section {
+  background-color: #1a0b2e;
+  padding: 50px 20px;
+}
+
+.host-container {
+  width: 100%;
+  max-width: 1000px;
+  padding: 60px 0px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.host-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Card Styles */
+.host-card {
+  background-color: #1d0b3a;
+  border-radius: 40px;
+  padding: 50px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  text-align: left;
+}
+
+.host-image img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Content Styles */
+.host-name {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.host-bio {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #cccccc;
+  margin-bottom: 25px;
+}
+
+/* Social Icons (Host card) */
+.host-card .social-links {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 15px;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: white;
+  font-size: 1.1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  /* Simulating the subtle gradient look */
+  background: linear-gradient(145deg, #2a1155, #1d0b3a);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: translateY(-3px);
+  border-color: #ff00ff; /* Purple/pink glow effect */
+}
+
+/* ............ footer........... */
+
+.footer {
+  background-image: url(/assets/footer-bg.png);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  width: 100%;
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  gap: 20px;
+}
+
+.footer-content {
+  position: relative;
+  z-index: 2;
+}
+/* Logo  */
+.logo {
+  color: #ffffff;
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  background: linear-gradient(90deg, #ff6b6b, #c74feb);
+  background-clip: text;
+  color: transparent;
+}
+
+/* Social Links Layout (Footer) */
+.footer .social-links {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  justify-content: center;
+  gap: 16px 30px;
+  margin-bottom: 30px;
+}
+
+.footer .social-links a {
+  color: #b3b3b3;
+  text-decoration: none;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+}
+
+.footer .social-links a:hover {
+  color: #ffffff;
+}
+
+.footer .social-links i {
+  font-size: 1.1rem;
+}
+
+/* ---------------- Mobile responsive rules ---------------- */
+@media (max-width: 768px) {
+  /* Navbar */
+  .nav-links,
+  .subscribe-btn {
+    display: none;
+  }
+  .hamburger-menu-section {
+    display: block;
+  }
+
+  /* Banner */
+  .hero-circle {
+    width: 240px;
+    height: 240px;
+  }
+  .brand-title {
+    font-size: 42px;
+  }
+  .tagline {
+    font-size: 16px;
+  }
+  .btn {
+    padding: 8px 20px;
+    font-size: 16px;
+  }
+  .hero-circle .badge-new {
+    font-size: 14px;
+    padding: 6px 10px;
+    top: 6%;
+    right: 5%;
+  }
+
+  /* About section */
+  .about-section h2 {
+    font-size: 1.8rem;
+  }
+  .about-section .description,
+  .about-section .cta-text {
+    font-size: 1rem;
+  }
+
+  /* Why Choose title */
+  .why-choose .section-title {
+    font-size: 2rem;
+  }
+
+  /* Episodes title */
+  .episodes-section .section-title {
+    font-size: 2rem;
+  }
+
+  /* Host section */
+  .host-section .section-title {
+    font-size: 2rem;
+  }
+  .host-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  .host-content {
+    align-items: center;
+  }
+  .host-name {
+    font-size: 1.6rem;
+  }
+  .host-bio {
+    font-size: 0.95rem;
+  }
+  .host-card .social-links {
+    justify-content: center;
+  }
+
+  /* Footer social links: 2 columns */
+  .footer .social-links {
+    grid-template-columns: repeat(2, auto);
+  }
+}
+
+/* Copyright Text */
+.copyright {
+  color: #f0e8e8;
+  font-size: 0.85rem;
+  margin-top: 10px;
+}
